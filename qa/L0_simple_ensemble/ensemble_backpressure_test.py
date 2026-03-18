@@ -166,7 +166,7 @@ class EnsembleBackpressureTest(tu.TestResultCollector):
     def test_single_request_with_different_limits(self):
         """
         Single streaming request that produces 16 responses via a three-step ensemble pipeline
-        (decoupled_producer → consumer_high_delay → consumer_low_delay) under various 
+        (decoupled_producer → consumer_high_delay → consumer_low_delay) under various
         max_inflight_requests configurations.
         """
         cases = [
